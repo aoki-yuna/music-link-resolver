@@ -21,8 +21,8 @@ Discord 音楽ボットなど、別プラットフォームのリンクを受け
 ### 使い方
 
 ```bash
-bun add music-link-resolver
-bunx music-link-resolver https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT
+bun add github:aoki-yuna/music-link-resolver
+bunx --package github:aoki-yuna/music-link-resolver music-link-resolver https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT
 ```
 
 ライブラリからは `resolveMusicLink(url)` を呼ぶだけです。候補はタイトル・
@@ -33,9 +33,9 @@ bunx music-link-resolver https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT
 ## Install
 
 ```bash
-bun add music-link-resolver
+bun add github:aoki-yuna/music-link-resolver
 # or
-npm install music-link-resolver
+npm install github:aoki-yuna/music-link-resolver
 ```
 
 ## Library usage
@@ -55,12 +55,12 @@ console.log(match?.confidence); // 0..1
 ## CLI usage
 
 ```bash
-bunx music-link-resolver https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT
+bunx --package github:aoki-yuna/music-link-resolver music-link-resolver https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT
 # Never Gonna Give You Up (spotify)
 #   -> Rick Astley - Never Gonna Give You Up (Official Video) [Rick Astley]
 #      https://www.youtube.com/watch?v=dQw4w9WgXcQ  confidence 0.85
 
-bunx music-link-resolver https://www.deezer.com/track/3135556 --json
+bunx --package github:aoki-yuna/music-link-resolver music-link-resolver https://www.deezer.com/track/3135556 --json
 ```
 
 ## API
