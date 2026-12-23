@@ -18,7 +18,7 @@ export function detectProvider(input: string): Provider | null {
 async function getJson(fetchFn: typeof fetch, url: string, timeoutMs: number): Promise<any> {
   const res = await fetchFn(url, {
     signal: AbortSignal.timeout(timeoutMs),
-    headers: { accept: "application/json", "user-agent": "music-link-resolver/0.1 (+https://github.com/DreamLikeAmonster/music-link-resolver)" },
+    headers: { accept: "application/json", "user-agent": "music-link-resolver/0.1 (+https://github.com/aoki-yuna/music-link-resolver)" },
   });
   if (!res.ok) throw new Error(`GET ${new URL(url).hostname} failed with HTTP ${res.status}`);
   return res.json();
