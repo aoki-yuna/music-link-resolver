@@ -1,6 +1,6 @@
 # music-link-resolver
 
-[![CI](https://github.com/DreamLikeAmonster/music-link-resolver/actions/workflows/ci.yml/badge.svg)](https://github.com/DreamLikeAmonster/music-link-resolver/actions/workflows/ci.yml)
+[![CI](https://github.com/aoki-yuna/music-link-resolver/actions/workflows/ci.yml/badge.svg)](https://github.com/aoki-yuna/music-link-resolver/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg)](https://www.typescriptlang.org/)
 
@@ -111,4 +111,4 @@ bun run cli https://www.deezer.com/track/3135556
 
 ## License
 
-[MIT](LICENSE) © DreamLikeAmonster
+[MIT](LICENSE) © aoki-yuna
