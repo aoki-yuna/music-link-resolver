@@ -1,0 +1,46 @@
+{
+  "author": "DreamLikeAmonster",
+  "bin": {
+    "music-link-resolver": "./dist/cli.js"
+  },
+  "bugs": {
+    "url": "https://github.com/DreamLikeAmonster/music-link-resolver/issues"
+  },
+  "dependencies": {
+    "youtubei.js": "^16.0.1"
+  },
+  "description": "Resolve Spotify, SoundCloud, Deezer, and Apple Music track links to a playable YouTube match — no API key required.",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "homepage": "https://github.com/DreamLikeAmonster/music-link-resolver#readme",
+  "keywords": ["music", "spotify", "soundcloud", "deezer", "apple-music", "youtube", "innertube", "discord-bot", "resolver"],
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "name": "music-link-resolver",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DreamLikeAmonster/music-link-resolver.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "cli": "bun run src/cli.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "version": "0.1.0"
+}
