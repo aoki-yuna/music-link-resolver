@@ -9,7 +9,7 @@
   "dependencies": {
     "youtubei.js": "^16.0.1"
   },
-  "description": "Resolve Spotify, SoundCloud, Deezer, and Apple Music track links to a playable YouTube match — no API key required.",
+  "description": "Resolve Spotify, SoundCloud, Deezer, and Apple Music track links to a playable YouTube match \u2014 no API key required.",
   "devDependencies": {
     "@types/bun": "latest",
     "@types/node": "^26.6.12",
@@ -24,9 +24,23 @@
       "types": "./dist/index.d.ts"
     }
   },
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "homepage": "https://github.com/aoki-yuna/music-link-resolver#readme",
-  "keywords": ["music", "spotify", "soundcloud", "deezer", "apple-music", "youtube", "innertube", "discord-bot", "resolver"],
+  "keywords": [
+    "music",
+    "spotify",
+    "soundcloud",
+    "deezer",
+    "apple-music",
+    "youtube",
+    "innertube",
+    "discord-bot",
+    "resolver"
+  ],
   "license": "MIT",
   "main": "./dist/index.js",
   "name": "music-link-resolver",
@@ -38,7 +52,8 @@
     "build": "tsc -p tsconfig.build.json",
     "cli": "bun run src/cli.ts",
     "test": "bun test",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepare": "tsc -p tsconfig.build.json"
   },
   "type": "module",
   "types": "./dist/index.d.ts",
