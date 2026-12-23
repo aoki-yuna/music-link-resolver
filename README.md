@@ -8,6 +8,28 @@ Resolve **Spotify, SoundCloud, Deezer, and Apple Music** track links to a playab
 
 Built for Discord music bots and any app that receives a link from one platform but plays audio from YouTube.
 
+
+## 日本語
+
+### 概要
+
+Spotify / SoundCloud / Deezer / Apple Music の楽曲リンクを、APIキーなしで
+再生可能な YouTube 動画に解決する TypeScript ライブラリ + CLI です。
+Discord 音楽ボットなど、別プラットフォームのリンクを受け取って YouTube で
+再生するアプリ向けに作りました。
+
+### 使い方
+
+```bash
+bun add music-link-resolver
+bunx music-link-resolver https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT
+```
+
+ライブラリからは `resolveMusicLink(url)` を呼ぶだけです。候補はタイトル・
+アーティスト・再生時間の近さでスコアリングされ、`confidence`（0〜1）付きで
+返ります。詳しい API は下の英語ドキュメントを参照してください。
+不具合報告や提案は Issue へ、日本語でも英語でも大丈夫です。
+
 ## Install
 
 ```bash
