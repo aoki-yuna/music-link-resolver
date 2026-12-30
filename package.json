@@ -7,7 +7,7 @@
     "url": "https://github.com/aoki-yuna/music-link-resolver/issues"
   },
   "dependencies": {
-    "youtubei.js": "^16.0.1"
+    "youtubei.js": "^18.3.0"
   },
   "description": "Resolve Spotify, SoundCloud, Deezer, and Apple Music track links to a playable YouTube match \u2014 no API key required.",
   "devDependencies": {
